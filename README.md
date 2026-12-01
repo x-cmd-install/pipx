@@ -14,13 +14,13 @@ x install pipx
 
 ## Code insight
 
-Total: **48,986** lines of code across **188** files in the top 5 languages.
+Total: **49,016** lines of code across **188** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Python | 39,124 | 1,034 | 7,976 | 138 |
 | ReStructuredText | 6,004 | 0 | 2,248 | 39 |
-| Toml | 3,501 | 16 | 706 | 8 |
+| Toml | 3,531 | 16 | 714 | 8 |
 | Svg | 246 | 0 | 0 | 2 |
 | Json | 65 | 0 | 0 | 1 |
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.19.2` (2026-11-28)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-12-01
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 13,048 · **Forks**: 800 · **Open issues**: 1,027 · **Contributors**: 312
+- **Stars**: 13,052 · **Forks**: 804 · **Open issues**: 1,103 · **Contributors**: 312
 
 ## Totals (cumulative)
 
-- **Releases**: 115 · **Merged PRs**: 1231 · **Open PRs**: 4 · **Closed issues**: 1026 · **Open issues**: 1 · **Commits**: 1508
+- **Releases**: 115 · **Merged PRs**: 1233 · **Open PRs**: 9 · **Closed issues**: 1026 · **Open issues**: 77 · **Commits**: 1510
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 11 | 74 | 4 | 24 | 1 | 70 |
-| last60d | 2026-10-01 | 34 | 318 | 4 | 109 | 1 | 340 |
-| 90d | 2026-09-01 | 41 | 340 | 4 | 115 | 1 | 377 |
-| last180d | 2026-06-03 | 55 | 502 | 4 | 138 | 1 | 555 |
-| 360d | 2025-12-05 | 63 | 588 | 4 | 160 | 1 | 661 |
-| last720d | 2024-12-10 | 64 | 618 | 4 | 216 | 1 | 688 |
+| 30d | 2026-11-01 | 11 | 76 | 9 | 24 | 77 | 72 |
+| last60d | 2026-10-02 | 33 | 316 | 9 | 108 | 77 | 342 |
+| 90d | 2026-09-02 | 40 | 341 | 9 | 115 | 77 | 379 |
+| last180d | 2026-06-04 | 55 | 501 | 9 | 138 | 77 | 557 |
+| 360d | 2025-12-06 | 63 | 590 | 9 | 160 | 77 | 663 |
+| last720d | 2024-12-11 | 64 | 620 | 9 | 216 | 77 | 689 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for pipx lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:57:36Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:18:45Z._
