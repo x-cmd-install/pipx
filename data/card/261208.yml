@@ -1,0 +1,135 @@
+about:
+  description: "Install and Run Python Applications in Isolated Environments"
+  license: MIT
+  homepage: https://pipx.pypa.io
+  head: e32daad
+  archived: false
+  latestVersion: "1.19.3"
+  latestRelease: "1.19.3"
+  latestPrerelease: "1.1.0rc0"
+  collectedAt: 2026-12-08T11:17:35Z
+timeline:
+  created: 2018-10-06
+  lastCommit: 2026-12-06
+  lastVersion: 2026-12-06
+  lastRelease: 2026-12-06
+  lastPrerelease: 2026-10-18
+popularity:
+  star: 13116
+  watcher: 75
+  fork: 770
+  release: 116
+  contributor: 337
+  pullRequest: 1534
+  issue: 1107
+language:
+  Python: 2584423
+totalBytes: 2584423
+recent:
+  last30d:
+    since: 2026-11-08
+    release: 7
+    mergedPR: 130
+    openPR: 7
+    closedIssue: 97
+    openIssue: 1
+    commit: 133
+  last60d:
+    since: 2026-10-09
+    release: 31
+    mergedPR: 387
+    openPR: 7
+    closedIssue: 181
+    openIssue: 1
+    commit: 384
+  last90d:
+    since: 2026-09-09
+    release: 41
+    mergedPR: 417
+    openPR: 7
+    closedIssue: 194
+    openIssue: 1
+    commit: 456
+  last180d:
+    since: 2026-06-11
+    release: 55
+    mergedPR: 573
+    openPR: 7
+    closedIssue: 217
+    openIssue: 1
+    commit: 637
+  last360d:
+    since: 2025-12-13
+    release: 64
+    mergedPR: 667
+    openPR: 7
+    closedIssue: 239
+    openIssue: 1
+    commit: 743
+  last720d:
+    since: 2024-12-18
+    release: 65
+    mergedPR: 699
+    openPR: 7
+    closedIssue: 295
+    openIssue: 1
+    commit: 769
+total:
+  release: 116
+  mergedPR: 1312
+  openPR: 7
+  closedIssue: 1106
+  openIssue: 1
+  commit: 1590
+---
+path: /home/runner/.x-repo/github.com/pypa/pipx
+collectedAt: 2026-12-08T11:17:38Z
+loc:
+  Python:
+    code: 53953
+    comments: 1114
+    blanks: 10367
+    files: 148
+  ReStructuredText:
+    code: 6417
+    comments: 0
+    blanks: 2314
+    files: 39
+  Toml:
+    code: 3531
+    comments: 15
+    blanks: 714
+    files: 8
+  Svg:
+    code: 246
+    comments: 0
+    blanks: 0
+    files: 2
+  Json:
+    code: 67
+    comments: 0
+    blanks: 0
+    files: 1
+  Css:
+    code: 45
+    comments: 20
+    blanks: 8
+    files: 1
+  Fish:
+    code: 1
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 83
+    blanks: 39
+    files: 3
+total:
+  code: 64260
+  comments: 1232
+  blanks: 13442
+  files: 203
+---
+
+---
