@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1082382,
       "digest": "sha256:174fa1f30fc00ded76940dcf86911843d349c8b5ecd2d8c126c73888b0837a7e",
-      "download_count": 489,
+      "download_count": 2703,
       "created_at": "2026-12-09T05:14:53Z",
       "updated_at": "2026-12-09T05:14:53Z",
       "browser_download_url": "https://github.com/pypa/pipx/releases/download/1.19.4/pipx.pyz"
@@ -78,13 +78,13 @@
   "body": "<a name=\"release-1-19-4-changes\"></a>\n\n### Changes\n\n- With `--output json`, `pipx upgrade`, `pipx upgrade-all`, `pipx reinstall-all`, `pipx repair` and `pipx manifest sync` report unwrapped error messages that end with the failed installer's output, which now goes to stderr so stdout holds only the JSON document. On the terminal, the errors of `pipx upgrade --install`, `pipx reinstall` and `pipx manifest sync` read like those of `pipx install` ([#2719](https://github.com/pypa/pipx/pull/2719)) by @gaborbernat and @vinilpolepalli.\n- With `--output json`, error messages from `pipx install`, `pipx inject`, `pipx interpreter upgrade` and uncaught errors are no longer wrapped or indented, and a failed `pipx inject` ends its message with the installer's output. On the terminal, `pipx reinstall`, `pipx upgrade-all` and `pipx interpreter upgrade` print that output on its own lines ([#2710](https://github.com/pypa/pipx/pull/2710)) by @vinilpolepalli and @gaborbernat.\n\n<a name=\"release-1-19-4-fixed\"></a>\n\n### Bug fixes\n\n- On Linux, pipx again works in a `PIPX_HOME` that umask `0002` makes group-writable when the group holds only you, as the per-user groups of Debian and Ubuntu do. When you own a folder that another account can change, the error names it and the `chmod g-w,o-w` command that fixes it ([#2723](https://github.com/pypa/pipx/pull/2723)) by @gaborbernat. ([#2714](https://github.com/pypa/pipx/issues/2714))\n- `pipx expose` and `pipx unexpose` leave the links unchanged when they cannot write `pipx_metadata.json`, and `pipx expose` on an already exposed environment no longer rewrites it ([#2717](https://github.com/pypa/pipx/pull/2717)) by @TranHoaiPhu and @gaborbernat.\n- `pipx install` and `pipx runpip` now exit with an error instead of a traceback when `$PIPX_HOME/venvs/<package>` is a file or a broken symlink, and leave it in place ([#2715](https://github.com/pypa/pipx/pull/2715)) by @Doooo4love and @gaborbernat.\n- `pipx install` and other commands that expose resources no longer crash with `FileExistsError` when another task or pipx run creates the same link after pipx found the name free; pipx treats the name as taken ([#2722](https://github.com/pypa/pipx/pull/2722)) by @gaborbernat.\n- `pipx interpreter prune` no longer removes a standalone Python build still in use when `PIPX_HOME` is a symlink or the recorded interpreter path holds `..`; `pipx interpreter list` and `upgrade` now see those environments too ([#2712](https://github.com/pypa/pipx/pull/2712)) by @TranHoaiPhu and @gaborbernat.\n- `pipx reinstall-all` and other commands that expose resources no longer crash when another task or pipx run changes an exposed link while pipx checks it; pipx warns and skips it ([#2721](https://github.com/pypa/pipx/pull/2721)) by @gaborbernat.\n- `pipx reset --dry-run` now lists the apps and manual pages of an environment left by an interrupted reinstall; `pipx reset` and `pipx uninstall-all` remove them, and stop before uninstalling anything if restoring that environment fails ([#2713](https://github.com/pypa/pipx/pull/2713)) by @TranHoaiPhu and @gaborbernat.\n- `pipx upgrade --install`, `pipx reinstall` and `pipx manifest sync` no longer print pip's or uv's errors twice on the terminal ([#2719](https://github.com/pypa/pipx/pull/2719)) by @gaborbernat and @vinilpolepalli.\n- `pipx` reports a package listing it cannot read, for example one a start-up hook prefixed with a line, as an error instead of a `JSONDecodeError` traceback ([#2711](https://github.com/pypa/pipx/pull/2711)) by @qianeric-backup and @gaborbernat.\n\n### New Contributors\n\n- @Doooo4love made their first contribution in https://github.com/pypa/pipx/pull/2715\n\n[🐍 PyPI release](https://pypi.org/project/pipx/1.19.4/)\n\n[📜 Full Changelog](https://github.com/pypa/pipx/compare/1.19.3...1.19.4)\n",
   "reactions": {
     "url": "https://api.github.com/repos/pypa/pipx/releases/474715103/reactions",
-    "total_count": 1,
+    "total_count": 2,
     "+1": 0,
     "-1": 0,
     "laugh": 0,
     "hooray": 1,
     "confused": 0,
-    "heart": 0,
+    "heart": 1,
     "rocket": 0,
     "eyes": 0
   },
