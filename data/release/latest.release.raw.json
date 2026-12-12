@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/pypa/pipx/releases/477268753",
-  "assets_url": "https://api.github.com/repos/pypa/pipx/releases/477268753/assets",
-  "upload_url": "https://uploads.github.com/repos/pypa/pipx/releases/477268753/assets{?name,label}",
-  "html_url": "https://github.com/pypa/pipx/releases/tag/1.20.0",
-  "id": 477268753,
+  "url": "https://api.github.com/repos/pypa/pipx/releases/478914533",
+  "assets_url": "https://api.github.com/repos/pypa/pipx/releases/478914533/assets",
+  "upload_url": "https://uploads.github.com/repos/pypa/pipx/releases/478914533/assets{?name,label}",
+  "html_url": "https://github.com/pypa/pipx/releases/tag/1.21.1",
+  "id": 478914533,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOCQ1fNs4ccosR",
-  "tag_name": "1.20.0",
+  "node_id": "RE_kwDOCQ1fNs4ci6fl",
+  "tag_name": "1.21.1",
   "target_commitish": "main",
-  "name": "1.20.0",
+  "name": "1.21.1",
   "draft": false,
   "immutable": true,
   "prerelease": false,
-  "created_at": "2026-12-10T20:17:05Z",
-  "updated_at": "2026-12-10T20:18:53Z",
-  "published_at": "2026-12-10T20:18:53Z",
+  "created_at": "2026-12-11T22:19:12Z",
+  "updated_at": "2026-12-11T22:20:49Z",
+  "published_at": "2026-12-11T22:20:49Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/pypa/pipx/releases/assets/862159134",
-      "id": 862159134,
-      "node_id": "RA_kwDOCQ1fNs4zY4Ee",
+      "url": "https://api.github.com/repos/pypa/pipx/releases/assets/867508006",
+      "id": 867508006,
+      "node_id": "RA_kwDOCQ1fNs4ztR8m",
       "name": "pipx.pyz",
       "label": "",
       "uploader": {
@@ -65,19 +65,19 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 1087489,
-      "digest": "sha256:99ec4aa0a9c5b31b84c319b06ae721e452f179f1bf0a184c859e5408d7cafd34",
-      "download_count": 1240,
-      "created_at": "2026-12-10T20:18:52Z",
-      "updated_at": "2026-12-10T20:18:52Z",
-      "browser_download_url": "https://github.com/pypa/pipx/releases/download/1.20.0/pipx.pyz"
+      "size": 1088110,
+      "digest": "sha256:5a7d30943e8060b647e4de46723a3fd9b5185c9458d68c240e2cc5e7bfe9df53",
+      "download_count": 630,
+      "created_at": "2026-12-11T22:20:47Z",
+      "updated_at": "2026-12-11T22:20:48Z",
+      "browser_download_url": "https://github.com/pypa/pipx/releases/download/1.21.1/pipx.pyz"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/pypa/pipx/tarball/1.20.0",
-  "zipball_url": "https://api.github.com/repos/pypa/pipx/zipball/1.20.0",
-  "body": "<a name=\"release-1-20-0-added\"></a>\n\n### Features\n\n- When `pipx ensurepath --global` cannot read or write the system PATH configuration file, the error now names the file and the reason, and tells you to add the bin directory to `PATH` yourself, or to run pipx with `sudo` when access was refused ([#2726](https://github.com/pypa/pipx/pull/2726)) by @Doooo4love and @gaborbernat.\n\n<a name=\"release-1-20-0-fixed\"></a>\n\n### Bug fixes\n\n- Suggest a private job directory when GitHub Actions or Azure Pipelines sets `PIPX_HOME=/opt/pipx` and pipx rejects the runner's permissions ([#2739](https://github.com/pypa/pipx/pull/2739)) by @gaborbernat. ([#2714](https://github.com/pypa/pipx/issues/2714))\n- When pipx rejects a directory's write permissions, the error explains why the check applies inside a private parent directory and shows how to remove the write access ([#2740](https://github.com/pypa/pipx/pull/2740)) by @gaborbernat. ([#2734](https://github.com/pypa/pipx/issues/2734))\n- Fresh Linux root containers in GitHub Actions can install apps when `/github/home` fails pipx's permission check. With implicit storage paths, pipx uses `.pipx-github-actions` in root's account home ([#2743](https://github.com/pypa/pipx/pull/2743)) by @gaborbernat.\n- On POSIX, a fresh install or managed run with an existing interpreter can use `umask 0002` when the existing parent directories pass pipx's permission checks. pipx masks group and other write permissions when it creates its home and virtual environment directories or installs shared pip ([#2741](https://github.com/pypa/pipx/pull/2741)) by @gaborbernat.\n- On Windows, `pipx run --python-args` and a quoted `pipx runpip` command line now drop the quotes around each argument: `-W \"ignore:some message\"` reaches Python and `list --format 'freeze'` reaches pip without the quotes. Arguments split on spaces, tabs and line breaks. Double quotes and backslashes follow the Microsoft C runtime rule, where 2n backslashes before `\"` become n and the quote opens or closes, and 2n+1 become n and a literal `\"`; backslashes before a `\"` that closes a quoted word stay as typed, so `\"C:\\My Dir\\\"` keeps its trailing backslash. A single quote opens a quote at the start of a word or right after an `=` that isn't part of `==`, `!=`, `<=` or `>=` and closes at the next single quote, so `C:\\Users\\O'Brien` and `pycache_prefix='C:\\My Cache'` both work. A single-quoted value can't hold an apostrophe, `\\\"` right before a space ends the quote, and a `\"` in unquoted code acts as a quote, so write `-c 'print(\" \")'` instead of `-c \"print(\\\" \\\")\"` and `-c 'print(\"hi\")'` instead of `-c print(\"hi\")`. An unclosed quote in a `pipx runpip` command line now reports `invalid pip arguments` instead of a traceback, on every platform ([#2727](https://github.com/pypa/pipx/pull/2727)) by @Xeltic69 and @gaborbernat.\n- Quote package specs in the commands pipx suggests, so they work when pasted into shells such as zsh: the `pipx[uv]` install examples in the docs, the hint shown when `uv` is missing, and the `pipx run --spec` hints listed when an app is not found ([#2490](https://github.com/pypa/pipx/pull/2490)) by @iceberg-kitten, @fallintoplace and @gaborbernat.\n- Reject an empty or blank package spec, such as `pipx install \"$PKG\"` with `PKG` unset, instead of installing the project in the working directory. `pipx run` and its `--with`, `pipx inject` and `--preinstall` reject it too, on both backends ([#2725](https://github.com/pypa/pipx/pull/2725)) by @driftwright and @gaborbernat.\n- Report a missing local package path in `pipx install`, `pipx inject`, `pipx run --spec`, and `pipx install-all`. For example, `pipx install ./missing-project` reports `./missing-project does not exist` ([#2738](https://github.com/pypa/pipx/pull/2738)) by @cansentay and @gaborbernat.\n- Suggest a private container directory when pipx rejects the mounted home in a GitHub Actions job running as root ([#2742](https://github.com/pypa/pipx/pull/2742)) by @gaborbernat.\n- The progress spinner now shows when standard output is redirected but standard error is still a terminal, and fits the width of that terminal; pip and uv progress bars that pipx forwards to standard error now fit that terminal too. On Windows the spinner hides and restores the cursor of the console standard error writes to ([#2730](https://github.com/pypa/pipx/pull/2730)) by @gaborbernat.\n- When a `--global` command cannot create its folders and `PIPX_GLOBAL_*` variables are set, the suggested `sudo` command now keeps those variables, so pipx uses the same folders when run as root. When the system forbids the change even for root, the error gives that reason and no longer suggests `sudo` ([#2729](https://github.com/pypa/pipx/pull/2729)) by @gaborbernat.\n- When a file blocks a directory that pipx needs to create, pipx reports the path and suggests moving the file. Read-only commands such as `pipx list` can use the platform log directory if a file blocks the configured log path ([#2736](https://github.com/pypa/pipx/pull/2736)) by @Doooo4love and @gaborbernat.\n- `pipx upgrade-all` shows progress again while checking for updates, even when every package is already up to date ([#2735](https://github.com/pypa/pipx/pull/2735)) by @xixi-box and @gaborbernat.\n- pipx no longer writes terminal escape codes into standard output when standard output is redirected to a file or pipe while standard error is a terminal and `COLUMNS` is exported; the spinner now clears only standard error, where it draws ([#2728](https://github.com/pypa/pipx/pull/2728)) by @qianeric-backup and @gaborbernat.\n- pipx now wraps each message to the width of the terminal it is printed on. Warnings and errors on standard error no longer wrap at 80 columns when standard output is redirected to a file or pipe, and `pipx uninject --output json` error messages no longer contain line breaks ([#2731](https://github.com/pypa/pipx/pull/2731)) by @gaborbernat.\n\n### New Contributors\n\n- @Xeltic69 made their first contribution in https://github.com/pypa/pipx/pull/2727\n- @iceberg-kitten made their first contribution in https://github.com/pypa/pipx/pull/2490\n- @driftwright made their first contribution in https://github.com/pypa/pipx/pull/2725\n- @bakhsv made their first contribution in https://github.com/pypa/pipx/pull/2737\n\n[🐍 PyPI release](https://pypi.org/project/pipx/1.20.0/)\n\n[📜 Full Changelog](https://github.com/pypa/pipx/compare/1.19.4...1.20.0)\n",
+  "tarball_url": "https://api.github.com/repos/pypa/pipx/tarball/1.21.1",
+  "zipball_url": "https://api.github.com/repos/pypa/pipx/zipball/1.21.1",
+  "body": "<a name=\"release-1-21-1-fixed\"></a>\n\n### Bug fixes\n\n- When a file or broken symlink occupies an environment path, `pipx install-all` reports the path and continues with the other environments in the snapshot ([#2748](https://github.com/pypa/pipx/pull/2748)) by @qianeric-backup and @gaborbernat.\n- When pipx refuses an environment's interpreter, it identifies the owner or write permission that failed the check. For paths you own, the suggested `chmod` command removes only the rejected write permissions ([#2750](https://github.com/pypa/pipx/pull/2750)) by @xixi-box and @gaborbernat.\n\n[🐍 PyPI release](https://pypi.org/project/pipx/1.21.1/)\n\n[📜 Full Changelog](https://github.com/pypa/pipx/compare/1.21.0...1.21.1)\n",
   "reactions": {
-    "url": "https://api.github.com/repos/pypa/pipx/releases/477268753/reactions",
+    "url": "https://api.github.com/repos/pypa/pipx/releases/478914533/reactions",
     "total_count": 2,
     "+1": 0,
     "-1": 0,
@@ -88,5 +88,5 @@
     "rocket": 0,
     "eyes": 0
   },
-  "mentions_count": 10
+  "mentions_count": 3
 }
