@@ -14,13 +14,13 @@ x install pipx
 
 ## 代码洞察
 
-合计: **67,823** 行代码（覆盖前 5 种语言、共 **201** 个文件）。
+合计: **68,531** 行代码（覆盖前 5 种语言、共 **199** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 57,204 | 1,164 | 11,007 | 149 |
-| ReStructuredText | 6,707 | 0 | 2,394 | 41 |
-| Toml | 3,553 | 18 | 719 | 8 |
+| Python | 57,855 | 1,169 | 11,139 | 149 |
+| ReStructuredText | 6,764 | 0 | 2,417 | 39 |
+| Toml | 3,553 | 17 | 719 | 8 |
 | Svg | 246 | 0 | 0 | 2 |
 | Json | 67 | 0 | 0 | 1 |
 
@@ -30,9 +30,9 @@ x install pipx
 
 评分最低的几项:
 
-- **Code-Review** (4/10) — Found 12/29 approved changesets -- score normalized to 4
-- **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
+- **Code-Review** (4/10) — Found 13/28 approved changesets -- score normalized to 4
 - **Fuzzing** (0/10) — project is not fuzzed
+- **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
 
 ## 源代码
 
@@ -42,34 +42,34 @@ x install pipx
 
 ## 发布
 
-- **最新版本**: `1.21.5` (2026-12-15)
-- **最近提交**: 2026-12-15
+- **最新版本**: `1.21.8` (2026-12-17)
+- **最近提交**: 2026-12-17
 - **Release 含资产**: 1 个
 
 ## 流行度
 
-- **Star**: 13,071 · **Fork**: 770 · **开放 issue**: 1,118 · **贡献者**: 347
+- **Star**: 13,071 · **Fork**: 770 · **开放 issue**: 1,121 · **贡献者**: 351
 
 ## 累计统计
 
-- **发布数**: 124 · **已合并 PR**: 1363 · **开放 PR**: 4 · **已关闭 issue**: 1115 · **开放 issue**: 3 · **提交数**: 1649
+- **发布数**: 127 · **已合并 PR**: 1371 · **开放 PR**: 0 · **已关闭 issue**: 1121 · **开放 issue**: 0 · **提交数**: 1660
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 15 | 160 | 4 | 99 | 3 | 166 |
-| last60d | 2026-10-17 | 32 | 366 | 4 | 183 | 3 | 390 |
-| 90d | 2026-09-17 | 46 | 464 | 4 | 203 | 3 | 504 |
-| last180d | 2026-06-19 | 60 | 623 | 4 | 225 | 3 | 687 |
-| 360d | 2025-12-21 | 70 | 718 | 4 | 248 | 3 | 802 |
-| last720d | 2024-12-26 | 71 | 750 | 4 | 304 | 3 | 828 |
+| 30d | 2026-11-18 | 15 | 161 | 0 | 101 | 0 | 177 |
+| last60d | 2026-10-19 | 30 | 370 | 0 | 189 | 0 | 401 |
+| 90d | 2026-09-19 | 46 | 469 | 0 | 207 | 0 | 515 |
+| last180d | 2026-06-21 | 61 | 630 | 0 | 231 | 0 | 698 |
+| 360d | 2025-12-23 | 71 | 726 | 0 | 254 | 0 | 813 |
+| last720d | 2024-12-28 | 72 | 758 | 0 | 310 | 0 | 839 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [pipx.pyz](https://github.com/pypa/pipx/releases/download/1.21.5/pipx.pyz) | 1.0 MiB | `other` |
+| [pipx.pyz](https://github.com/pypa/pipx/releases/download/1.21.8/pipx.pyz) | 1.0 MiB | `other` |
 
 ## 改进这些数据
 
@@ -80,4 +80,4 @@ pipx 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261216.yml` · 2026-12-16T13:16:01Z._
+_数据快照: `data/card/261218.yml` · 2026-12-18T06:12:42Z._
