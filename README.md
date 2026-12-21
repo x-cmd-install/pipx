@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,072 · **Forks**: 773 · **Open issues**: 1,123 · **Contributors**: 351
+- **Stars**: 13,074 · **Forks**: 774 · **Open issues**: 1,123 · **Contributors**: 351
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 16 | 159 | 8 | 99 | 2 | 182 |
-| last60d | 2026-10-21 | 31 | 365 | 8 | 185 | 2 | 406 |
-| 90d | 2026-09-21 | 46 | 469 | 8 | 206 | 2 | 520 |
-| last180d | 2026-06-23 | 62 | 632 | 8 | 231 | 2 | 703 |
-| 360d | 2025-12-25 | 72 | 729 | 8 | 254 | 2 | 818 |
-| last720d | 2024-12-30 | 73 | 761 | 8 | 309 | 2 | 844 |
+| 30d | 2026-11-21 | 16 | 159 | 8 | 99 | 2 | 166 |
+| last60d | 2026-10-22 | 31 | 365 | 8 | 185 | 2 | 393 |
+| 90d | 2026-09-22 | 46 | 466 | 8 | 205 | 2 | 513 |
+| last180d | 2026-06-24 | 62 | 632 | 8 | 231 | 2 | 696 |
+| 360d | 2025-12-26 | 72 | 729 | 8 | 254 | 2 | 818 |
+| last720d | 2024-12-31 | 73 | 761 | 8 | 309 | 2 | 844 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for pipx lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:49:26Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:19:57Z._
