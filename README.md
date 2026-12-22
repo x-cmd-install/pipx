@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,074 · **Forks**: 774 · **Open issues**: 1,123 · **Contributors**: 351
+- **Stars**: 13,076 · **Forks**: 719 · **Open issues**: 1,126 · **Contributors**: 351
 
 ## Totals (cumulative)
 
-- **Releases**: 128 · **Merged PRs**: 1374 · **Open PRs**: 8 · **Closed issues**: 1121 · **Open issues**: 2 · **Commits**: 1665
+- **Releases**: 128 · **Merged PRs**: 1374 · **Open PRs**: 12 · **Closed issues**: 1121 · **Open issues**: 5 · **Commits**: 1665
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 16 | 159 | 8 | 99 | 2 | 166 |
-| last60d | 2026-10-22 | 31 | 365 | 8 | 185 | 2 | 393 |
-| 90d | 2026-09-22 | 46 | 466 | 8 | 205 | 2 | 513 |
-| last180d | 2026-06-24 | 62 | 632 | 8 | 231 | 2 | 696 |
-| 360d | 2025-12-26 | 72 | 729 | 8 | 254 | 2 | 818 |
-| last720d | 2024-12-31 | 73 | 761 | 8 | 309 | 2 | 844 |
+| 30d | 2026-11-22 | 16 | 159 | 12 | 99 | 5 | 166 |
+| last60d | 2026-10-23 | 31 | 363 | 12 | 183 | 5 | 393 |
+| 90d | 2026-09-23 | 45 | 466 | 12 | 205 | 5 | 513 |
+| last180d | 2026-06-25 | 61 | 631 | 12 | 231 | 5 | 696 |
+| 360d | 2025-12-27 | 72 | 729 | 12 | 254 | 5 | 818 |
+| last720d | 2025-01-01 | 73 | 761 | 12 | 309 | 5 | 844 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for pipx lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:19:57Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:01:10Z._
