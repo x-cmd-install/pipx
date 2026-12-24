@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1093170,
       "digest": "sha256:3a0c3e812db0ed91f220f5b668e53a7574a75f03291afb95ace48f473d1f15ff",
-      "download_count": 7655,
+      "download_count": 9899,
       "created_at": "2026-12-19T15:47:54Z",
       "updated_at": "2026-12-19T15:47:55Z",
       "browser_download_url": "https://github.com/pypa/pipx/releases/download/1.22.0/pipx.pyz"
