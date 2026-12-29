@@ -30,7 +30,7 @@ x install pipx
 
 评分最低的几项:
 
-- **Code-Review** (3/10) — Found 11/28 approved changesets -- score normalized to 3
+- **Code-Review** (3/10) — Found 9/28 approved changesets -- score normalized to 3
 - **Fuzzing** (0/10) — project is not fuzzed
 - **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
 
@@ -48,28 +48,47 @@ x install pipx
 
 ## 流行度
 
-- **Star**: 13,080 · **Fork**: 727 · **开放 issue**: 1,136 · **贡献者**: 350
+- **Star**: 13,082 · **Fork**: 729 · **开放 issue**: 1,137 · **贡献者**: 350
 
 ## 累计统计
 
-- **发布数**: 128 · **已合并 PR**: 1365 · **开放 PR**: 30 · **已关闭 issue**: 1121 · **开放 issue**: 15 · **提交数**: 1665
+- **发布数**: 128 · **已合并 PR**: 1365 · **开放 PR**: 32 · **已关闭 issue**: 1121 · **开放 issue**: 16 · **提交数**: 1665
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 14 | 135 | 30 | 95 | 15 | 148 |
-| last60d | 2026-10-29 | 28 | 210 | 30 | 119 | 15 | 232 |
-| 90d | 2026-09-29 | 44 | 453 | 30 | 204 | 15 | 496 |
-| last180d | 2026-07-01 | 61 | 617 | 30 | 227 | 15 | 689 |
-| 360d | 2026-01-02 | 72 | 720 | 30 | 254 | 15 | 816 |
-| last720d | 2025-01-07 | 73 | 751 | 30 | 309 | 15 | 844 |
+| 30d | 2026-11-29 | 13 | 135 | 32 | 95 | 16 | 148 |
+| last60d | 2026-10-30 | 25 | 208 | 32 | 119 | 16 | 232 |
+| 90d | 2026-09-30 | 43 | 453 | 32 | 204 | 16 | 496 |
+| last180d | 2026-07-02 | 61 | 616 | 32 | 227 | 16 | 689 |
+| 360d | 2026-01-03 | 72 | 720 | 32 | 254 | 16 | 816 |
+| last720d | 2025-01-08 | 73 | 751 | 32 | 309 | 16 | 844 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
 | [pipx.pyz](https://github.com/pypa/pipx/releases/download/1.22.0/pipx.pyz) | 1.0 MiB | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/pipx) 上共有 **175** 个发行版报告此项目。**19** 个 ✅ 已是最新上游版本，**98** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `1.22.0` | ✅ latest |
+| Debian 14 | `1.22.0` | ✅ latest |
+| Debian 13 | `1.7.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.8.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.4.3` | ⚠️ outdated |
+| Arch | `1.22.0` | ✅ latest |
+| Homebrew | `1.22.0` | ✅ latest |
+| Fedora rawhide | `1.21.5` | ⚠️ outdated |
+| Nix unstable | `1.16.6` | ⚠️ outdated |
+| Void | `1.17.2` | ⚠️ outdated |
+| Alpine edge | `1.18.16` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.15.0` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -80,4 +99,4 @@ pipx 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261228.yml` · 2026-12-28T07:26:15Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T07:41:54Z._
