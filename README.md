@@ -48,47 +48,28 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,082 · **Forks**: 729 · **Open issues**: 1,137 · **Contributors**: 350
+- **Stars**: 13,083 · **Forks**: 732 · **Open issues**: 1,137 · **Contributors**: 349
 
 ## Totals (cumulative)
 
-- **Releases**: 128 · **Merged PRs**: 1365 · **Open PRs**: 32 · **Closed issues**: 1121 · **Open issues**: 16 · **Commits**: 1665
+- **Releases**: 128 · **Merged PRs**: 1364 · **Open PRs**: 33 · **Closed issues**: 1121 · **Open issues**: 16 · **Commits**: 1665
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 13 | 135 | 32 | 95 | 16 | 148 |
-| last60d | 2026-10-30 | 25 | 208 | 32 | 119 | 16 | 232 |
-| 90d | 2026-09-30 | 43 | 453 | 32 | 204 | 16 | 496 |
-| last180d | 2026-07-02 | 61 | 616 | 32 | 227 | 16 | 689 |
-| 360d | 2026-01-03 | 72 | 720 | 32 | 254 | 16 | 816 |
-| last720d | 2025-01-08 | 73 | 751 | 32 | 309 | 16 | 844 |
+| 30d | 2026-11-30 | 13 | 131 | 33 | 94 | 16 | 148 |
+| last60d | 2026-10-31 | 24 | 207 | 33 | 119 | 16 | 232 |
+| 90d | 2026-10-01 | 43 | 451 | 33 | 204 | 16 | 496 |
+| last180d | 2026-07-03 | 61 | 615 | 33 | 227 | 16 | 689 |
+| 360d | 2026-01-04 | 72 | 719 | 33 | 254 | 16 | 816 |
+| last720d | 2025-01-09 | 73 | 750 | 33 | 309 | 16 | 844 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [pipx.pyz](https://github.com/pypa/pipx/releases/download/1.22.0/pipx.pyz) | 1.0 MiB | `other` |
-
-## Distribution status
-
-Reported by **175** distros on [repology.org](https://repology.org/project/pipx). **19** are ✅ on the latest upstream release, **98** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.22.0` | ✅ latest |
-| Debian 14 | `1.22.0` | ✅ latest |
-| Debian 13 | `1.7.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.8.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.4.3` | ⚠️ outdated |
-| Arch | `1.22.0` | ✅ latest |
-| Homebrew | `1.22.0` | ✅ latest |
-| Fedora rawhide | `1.21.5` | ⚠️ outdated |
-| Nix unstable | `1.16.6` | ⚠️ outdated |
-| Void | `1.17.2` | ⚠️ outdated |
-| Alpine edge | `1.18.16` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.15.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -99,4 +80,4 @@ Install metadata for pipx lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:41:53Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:18:02Z._
